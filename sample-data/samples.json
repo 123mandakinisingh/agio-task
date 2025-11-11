@@ -1,0 +1,20 @@
+[
+  {
+    "subject": "Big Diwali Sale! Up to 50% off",
+    "sender": "marketing@abc.com",
+    "body": "Get 50% off on all fashion items this weekend. Use code DIWALI50 at checkout.",
+    "received_date": "2025-11-03T09:00:00"
+  },
+  {
+    "subject": "Your invoice from ShopNow",
+    "sender": "billing@shopnow.com",
+    "body": "Thanks for your purchase. Your invoice #12345 is attached. Order will ship in 2 days.",
+    "received_date": "2025-10-25T12:34:00"
+  },
+  {
+    "subject": "Monthly Product Updates — October",
+    "sender": "news@techco.com",
+    "body": "Welcome to the October edition of our newsletter. In this issue: product updates, blog highlights.",
+    "received_date": "2025-10-01T08:15:00"
+  }
+]
